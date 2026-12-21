@@ -44,7 +44,7 @@ export const accommodationsPage: PageDefinition = {
     {
       type: 'room_cards_section',
       props: {
-        roomSlugs: ['one-bedroom-villa', 'two-bedroom-villa'],
+        roomSlugs: ['one-bedroom-villa', 'two-bedroom-villa', 'honeymoon-villa'],
         variant: 'featured',
         background: 'white',
         layout: 'stack',
