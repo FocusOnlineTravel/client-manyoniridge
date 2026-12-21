@@ -23,6 +23,11 @@ export const ROOM_SEO: Record<string, SeoEntry> = {
     description:
       'Two-bedroom, two-bathroom family villa in Manyoni Private Game Reserve, KZN: 320 sqm with a private pool and shared living area. Opening May 2027.',
   },
+  'honeymoon-villa': {
+    title: 'Honeymoon Safari Villa in KwaZulu-Natal',
+    description:
+      'Private honeymoon villa overlooking the waterhole at Manyoni Private Game Reserve, KZN: king bed, outdoor hot tub, freestanding bath and private boma. Opening April 2027.',
+  },
 };
 
 export const ACTIVITY_SEO: Record<string, SeoEntry> = {

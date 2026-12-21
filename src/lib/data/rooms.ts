@@ -94,6 +94,50 @@ Both bedrooms can be configured with either extra length king-size beds or twin 
     heroImage: '/images/2-bed 1.jpg',
     placeholderClass: 'placeholder-room',
   },
+  {
+    slug: 'honeymoon-villa',
+    title: 'Honeymoon Villa',
+    subtitle: 'A romantic retreat for two',
+    description: `The Honeymoon Villa is Manyoni Ridge's most private and romantic retreat, designed for couples celebrating a special occasion. Perched to take in premium views over the waterhole, the villa pairs intimate luxury with the raw beauty of the African bush.
+
+Inside, an extra-length king-size bed is positioned to maximise the view, and the en-suite bathroom features both indoor and outdoor showers alongside a freestanding bathtub. Outside, a private boma, outdoor hot tub and spa bath, and a covered patio with a swing bed invite you to slow down and savour every moment together.`,
+    shortDescription:
+      'Our most private villa, overlooking the waterhole. Perfect for honeymoons and special celebrations.',
+    capacity: {
+      adults: 2,
+      children: 1,
+    },
+    size: '150 sqm total (110 sqm under cover, including covered patio and terrace)',
+    bedrooms: 1,
+    bathrooms: 1,
+    amenities: [
+      'Extra length king-size bed',
+      'Private outdoor hot tub & spa bath',
+      'Freestanding bathtub',
+      'Indoor & outdoor showers',
+      'Mini bar',
+      'Coffee station',
+      'Safe',
+      'Complimentary Wi-Fi',
+      'Air conditioning & ceiling fans',
+    ],
+    features: [
+      'Premium views overlooking the waterhole',
+      'Private boma',
+      'Covered patio with swing bed',
+      'Twice-daily housekeeping',
+      'Turn-down service',
+      'Ideal for honeymoons and special occasions',
+    ],
+    images: [
+      '/images/1-bed 1.jpg',
+      '/images/1-bed 2.jpg',
+      '/images/1-bed 3.jpg',
+      '/images/1-bed 4.jpg',
+    ],
+    heroImage: '/images/1-bed 1.jpg',
+    placeholderClass: 'placeholder-room',
+  },
 ];
 
 export function getRoomBySlug(slug: string): Room | undefined {
