@@ -111,9 +111,9 @@ export const aboutPage: PageDefinition = {
       type: 'opening_info',
       props: {
         subtitle: 'Coming Soon',
-        title: 'Opening April 2027',
+        title: 'Opening May 2027',
         description:
-          'Manyoni Ridge Safari Lodge is currently under construction and will welcome its first guests in April 2027. We invite you to register your interest and be among the first to experience our new lodge.',
+          'Manyoni Ridge Safari Lodge is currently under construction and will welcome its first guests in May 2027. We invite you to register your interest and be among the first to experience our new lodge.',
         imageSrc: '/images/2-bed 6.jpg',
         background: 'white',
       },
