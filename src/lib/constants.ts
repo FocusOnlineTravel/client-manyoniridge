@@ -1,8 +1,8 @@
 export const SITE_CONFIG = {
   name: 'Manyoni Ridge',
   tagline: 'Intimate Luxury in the Wild',
-  description: 'Experience intimate luxury at Manyoni Ridge Safari Lodge. Boutique accommodation in the heart of Manyoni Private Game Reserve, KwaZulu-Natal. Opening April 2027.',
-  opening: 'April 2027',
+  description: 'Experience intimate luxury at Manyoni Ridge Safari Lodge. Boutique accommodation in the heart of Manyoni Private Game Reserve, KwaZulu-Natal. Opening May 2027.',
+  opening: 'May 2027',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.manyoniridge.com',
 } as const;
 

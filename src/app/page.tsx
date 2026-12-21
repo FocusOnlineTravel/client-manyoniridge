@@ -11,7 +11,7 @@ const homeSchema = {
   "@type": "LodgingBusiness",
   "name": "Manyoni Ridge Safari Lodge",
   "alternateName": "Manyoni Ridge",
-  "description": "Boutique luxury safari lodge in Manyoni Private Game Reserve, KwaZulu-Natal. Offering Big 5 game drives, nine private villas (five one-bedroom, three two-bedroom and one honeymoon villa), all-inclusive luxury experiences, and conservation-focused activities. Opening April 2027.",
+  "description": "Boutique luxury safari lodge in Manyoni Private Game Reserve, KwaZulu-Natal. Offering Big 5 game drives, nine private villas (five one-bedroom, three two-bedroom and one honeymoon villa), all-inclusive luxury experiences, and conservation-focused activities. Opening May 2027.",
   "url": "https://www.manyoniridge.com",
   "telephone": "+27828920598",
   "email": "enquiries@manyoniridge.com",
@@ -35,7 +35,7 @@ const homeSchema = {
     { "@type": "LocationFeatureSpecification", "name": "Fine Dining", "value": true }
   ],
   "numberOfRooms": "9",
-  // starRating omitted until the lodge is officially graded (it opens April 2027).
+  // starRating omitted until the lodge is officially graded (it opens May 2027).
   "containedInPlace": {
     "@type": "Park",
     "name": "Manyoni Private Game Reserve"
@@ -46,7 +46,7 @@ const homeSchema = {
   ],
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
-    "validFrom": "2027-04-01",
+    "validFrom": "2027-05-01",
     "opens": "00:00",
     "closes": "23:59",
     "dayOfWeek": [
@@ -68,13 +68,13 @@ const breadcrumbSchema = {
   ]
 };
 
-// TODO: Remove this schema when the lodge opens (April 2027)
+// TODO: Remove this schema when the lodge opens (May 2027)
 const openingEventSchema = {
   "@context": "https://schema.org",
   "@type": "Event",
   "name": "Manyoni Ridge Safari Lodge — Grand Opening",
   "description": "The grand opening of Manyoni Ridge, a boutique luxury Big 5 safari lodge in Manyoni Private Game Reserve, KwaZulu-Natal. nine private villas, all-inclusive luxury, expert guides, and unforgettable wildlife encounters.",
-  "startDate": "2027-04-01",
+  "startDate": "2027-05-01",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "location": {

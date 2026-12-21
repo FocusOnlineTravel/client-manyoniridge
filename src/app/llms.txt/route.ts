@@ -27,11 +27,11 @@ export async function GET() {
 
   const body = `# Manyoni Ridge Safari Lodge
 
-> Manyoni Ridge is a boutique, all-inclusive luxury Big 5 safari lodge with nine private villas in Manyoni Private Game Reserve (23,000 ha), north-eastern KwaZulu-Natal (Zululand), South Africa. It opens on 1 April 2027.
+> Manyoni Ridge is a boutique, all-inclusive luxury Big 5 safari lodge with nine private villas in Manyoni Private Game Reserve (23,000 ha), north-eastern KwaZulu-Natal (Zululand), South Africa. It opens on 1 May 2027.
 
 ## At a glance
 
-- Opening date: 1 April 2027 (taking bookings now)
+- Opening date: 1 May 2027 (taking bookings now)
 - Location: ${CONTACT.location}
 - Reserve: Manyoni Private Game Reserve, 23,000 hectares, Big 5, rhino conservation and a pangolin sanctuary
 - Villas: 9 in total. 5 One Bedroom Villas, 3 Two Bedroom Villas and 1 Honeymoon Villa
