@@ -54,7 +54,7 @@ export const offersPage: PageDefinition = {
               'Complimentary spa treatment',
               'Priority room selection',
             ],
-            validUntil: 'Valid for stays from May 2027',
+            validUntil: 'Valid for stays from 2027',
             imageSrc: '/images/Birds and Wildlife/DSC00569.jpeg',
           },
           {
