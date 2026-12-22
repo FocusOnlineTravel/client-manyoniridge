@@ -16,17 +16,17 @@ export const ROOM_SEO: Record<string, SeoEntry> = {
   'one-bedroom-villa': {
     title: 'One Bedroom Safari Villa in KwaZulu-Natal',
     description:
-      'Private one-bedroom villa for couples in Manyoni Private Game Reserve, KZN: 150 sqm, king bed, outdoor shower, fireplace and bush-view deck. Opening May 2027.',
+      'Private one-bedroom villa for couples in Manyoni Private Game Reserve, KZN: 150 sqm, king bed, outdoor shower, fireplace and bush-view deck. Opening 2027.',
   },
   'two-bedroom-villa': {
     title: 'Two Bedroom Family Safari Villa in KwaZulu-Natal',
     description:
-      'Two-bedroom, two-bathroom family villa in Manyoni Private Game Reserve, KZN: 320 sqm with a private pool and shared living area. Opening May 2027.',
+      'Two-bedroom, two-bathroom family villa in Manyoni Private Game Reserve, KZN: 320 sqm with a private pool and shared living area. Opening 2027.',
   },
   'honeymoon-villa': {
     title: 'Honeymoon Safari Villa in KwaZulu-Natal',
     description:
-      'Private honeymoon villa overlooking the waterhole at Manyoni Private Game Reserve, KZN: king bed, outdoor hot tub, freestanding bath and private boma. Opening April 2027.',
+      'Private honeymoon villa overlooking the waterhole at Manyoni Private Game Reserve, KZN: king bed, outdoor hot tub, freestanding bath and private boma. Opening 2027.',
   },
 };
 

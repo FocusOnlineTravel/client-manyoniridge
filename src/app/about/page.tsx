@@ -24,7 +24,7 @@ const breadcrumbSchema = {
   ]
 };
 
-// TODO: Remove this schema when the lodge opens (May 2027)
+// TODO: Remove this schema when the lodge opens (2027)
 const openingEventSchema = {
   "@context": "https://schema.org",
   "@type": "Event",

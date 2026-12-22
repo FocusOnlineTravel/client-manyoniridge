@@ -117,7 +117,7 @@ const childAgeOptions = [
   { value: '12', label: '12 years' },
 ];
 
-// Minimum booking date: 1 May 2027
+// Minimum booking date: first bookable date in 2027
 const MIN_BOOKING_DATE = '2027-05-01';
 
 interface EnquiryFormProps {

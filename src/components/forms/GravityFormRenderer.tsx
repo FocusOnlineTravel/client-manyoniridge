@@ -359,7 +359,7 @@ export function GravityFormRenderer({
         )?.id;
         const arrivalDate = arrivalFieldId ? watch(`input_${arrivalFieldId}`) : null;
 
-        // Minimum booking date: 1 May 2027
+        // Minimum booking date: first bookable date in 2027
         const minBookingDate = '2027-05-01';
 
         // For departure, use the later of: arrival date or min booking date
